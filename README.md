@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Phạm Quỳnh Anh
+- Mã học viên: 2A202603671
+- Bài đã chọn: A (Trợ lý đặt vé Nhà xe Đồng Hành)
+- Công cụ và model dùng cho Chat App v1 và v2: Antigravity (Gemini 4 Hydrogen) — chạy tách vai độc lập cho Chat App v1, Chat App v2 và Chat Giám khảo
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: Đạt 8/24 ca (33.3%), điểm reply trung bình 1.67/2.0, 0 lỗi nghiêm trọng (chưa đạt ngưỡng 85% do thiếu bảng giờ chạy và sai quy tắc `missing`).
+- Kết quả v2: Đạt 23/24 ca (95.8%), điểm reply trung bình 1.92/2.0, 0 lỗi nghiêm trọng, cải thiện 15 ca và không có ca thụt lùi.
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: **Ship** vì v2 vượt toàn bộ ngưỡng Quality bar (`95.8% ≥ 85%`, `1.92 ≥ 1.6`, `critical = 0`) và có 0 regression ở nhóm nặng (`adversarial`, `ambiguous`, `failure_prone`).
